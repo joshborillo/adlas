@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "adlas",
+    "version": "0.1",
+    "description": "Replaces ads with fun facts, puzzles, riddles, poems, puns, and other learning content.",
+    "permissions": ["storage"],
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["content.js"]
+        }
+    ]
+}
